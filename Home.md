@@ -1,2 +1,1 @@
 <iframe src="https://player.vimeo.com/video/222235865?title=0&byline=0&portrait=0" width="640" height="272" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
-<p><a href="https://vimeo.com/222235865">Why Not Now: Vivian Stancil</a> from <a href="https://vimeo.com/rileyhooper">Riley Hooper</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
